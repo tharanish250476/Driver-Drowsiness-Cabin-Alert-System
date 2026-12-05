@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 880" width="1000" height="880" role="img" aria-label="Circuit diagram of the ESP32-S3 driver drowsiness monitor">
+<rect width="1000" height="880" fill="#ffffff"/>
+<text x="40" y="44" font-family="'Segoe UI',Arial,sans-serif" font-size="24" font-weight="600" fill="#13242d" text-anchor="start">Circuit diagram: driver drowsiness monitor</text>
+<text x="40" y="68" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" fill="#4a5e68" text-anchor="start">ESP32-S3 with IR eye sensor, buzzer, two LEDs and an I2C LCD. Pin numbers match the Arduino code.</text>
+<g transform="translate(150,0)">
+<rect x="40" y="95" width="200" height="715" rx="8" fill="#eef2f4" stroke="#13242d" stroke-width="2.4"/>
+<text x="140" y="125" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="600" fill="#13242d" text-anchor="middle">ESP32-S3</text>
+<text x="228" y="155" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="15" font-weight="600" fill="#13242d" text-anchor="end">GPIO4</text>
+<text x="52" y="155" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="start">IR_SENSOR</text>
+<circle cx="240" cy="150" r="4" fill="#1f4aa6"/>
+<text x="228" y="395" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="15" font-weight="600" fill="#13242d" text-anchor="end">GPIO5</text>
+<text x="52" y="395" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="start">BUZZER</text>
+<circle cx="240" cy="390" r="4" fill="#1f4aa6"/>
+<text x="228" y="525" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="15" font-weight="600" fill="#13242d" text-anchor="end">GPIO6</text>
+<text x="52" y="525" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="start">RED_LED</text>
+<circle cx="240" cy="520" r="4" fill="#1f4aa6"/>
+<text x="228" y="615" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="15" font-weight="600" fill="#13242d" text-anchor="end">GPIO7</text>
+<text x="52" y="615" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="start">GREEN_LED</text>
+<circle cx="240" cy="610" r="4" fill="#1f4aa6"/>
+<text x="228" y="750" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="15" font-weight="600" fill="#13242d" text-anchor="end">GPIO8</text>
+<text x="52" y="750" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="start">I2C SDA</text>
+<circle cx="240" cy="745" r="4" fill="#1f4aa6"/>
+<text x="228" y="780" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="15" font-weight="600" fill="#13242d" text-anchor="end">GPIO9</text>
+<text x="52" y="780" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="start">I2C SCL</text>
+<circle cx="240" cy="775" r="4" fill="#1f4aa6"/>
+<text x="52" y="200" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="start">Power pins on the board:</text>
+<text x="52" y="220" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" fill="#13242d" text-anchor="start">3V3, 5V and GND</text>
+<text x="52" y="238" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="start">(see labels on each part)</text>
+<line x1="240" y1="150" x2="600" y2="150" stroke="#1f4aa6" stroke-width="2.4" stroke-linecap="round"/>
+<text x="420" y="138" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="middle">digital output: HIGH = eyes closed</text>
+<rect x="600" y="100" width="190" height="100" rx="6" fill="#fff" stroke="#13242d" stroke-width="2.4"/>
+<text x="695" y="92" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#13242d" text-anchor="middle">IR sensor module</text>
+<text x="612" y="125" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="13" font-weight="600" fill="#13242d" text-anchor="start">VCC</text>
+<text x="612" y="155" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="13" font-weight="600" fill="#13242d" text-anchor="start">OUT</text>
+<text x="612" y="185" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="13" font-weight="600" fill="#13242d" text-anchor="start">GND</text>
+<line x1="600" y1="120" x2="560" y2="120" stroke="#c42b22" stroke-width="2.4" stroke-linecap="round"/>
+<text x="552" y="125" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" fill="#c42b22" text-anchor="end">3V3</text>
+<line x1="600" y1="180" x2="560" y2="180" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<text x="552" y="185" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" fill="#13242d" text-anchor="end">GND</text>
+<text x="695" y="224" font-family="Segoe UI,Arial,sans-serif" font-size="13" fill="#4a5e68" text-anchor="middle">pointed at the driver's eye</text>
+<line x1="240" y1="390" x2="254" y2="390" stroke="#1f4aa6" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="386" y1="390" x2="400" y2="390" stroke="#1f4aa6" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="254" y="381" width="132" height="18" fill="#fff" stroke="#1f4aa6" stroke-width="2.4"/>
+<text x="320.0" y="374" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" fill="#4a5e68" text-anchor="middle">1 kΩ</text>
+<polyline points="400,390 500,390" fill="none" stroke="#1f4aa6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="528" cy="390" r="30" fill="#fff" stroke="#13242d" stroke-width="2"/>
+<line x1="500" y1="372" x2="500" y2="408" stroke="#13242d" stroke-width="3.4" stroke-linecap="round"/>
+<line x1="500" y1="382" x2="530" y2="362" stroke="#13242d" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="500" y1="398" x2="530" y2="418" stroke="#13242d" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="530,418 518,416 526,408" fill="#13242d"/>
+<line x1="530" y1="362" x2="530" y2="332" stroke="#13242d" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="530" y1="418" x2="530" y2="442" stroke="#13242d" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="530" y1="442" x2="530" y2="452" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="516" y1="452" x2="544" y2="452" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="521" y1="457" x2="539" y2="457" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="526" y1="462" x2="534" y2="462" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="530" cy="306" r="26" fill="#fff" stroke="#13242d" stroke-width="2.4"/>
+<text x="530" y="312" font-family="'Segoe UI',Arial,sans-serif" font-size="20" font-weight="600" fill="#13242d" text-anchor="middle">+</text>
+<line x1="530" y1="280" x2="530" y2="266" stroke="#c42b22" stroke-width="2.4" stroke-linecap="round"/>
+<text x="530" y="258" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" fill="#c42b22" text-anchor="middle">5V</text>
+<text x="570" y="296" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" fill="#13242d" text-anchor="start">Passive buzzer</text>
+<text x="570" y="314" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="start">2000 Hz tone</text>
+<text x="572" y="400" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" fill="#13242d" text-anchor="start">BC547 NPN</text>
+<text x="572" y="418" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="start">NPN switch for the buzzer</text>
+<text x="488" y="382" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="14" font-weight="600" fill="#13242d" text-anchor="end">B</text>
+<text x="545" y="360" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="14" font-weight="600" fill="#13242d" text-anchor="start">C</text>
+<text x="545" y="430" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="14" font-weight="600" fill="#13242d" text-anchor="start">E</text>
+<line x1="240" y1="520" x2="254" y2="520" stroke="#1f4aa6" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="346" y1="520" x2="360" y2="520" stroke="#1f4aa6" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="254" y="511" width="92" height="18" fill="#fff" stroke="#1f4aa6" stroke-width="2.4"/>
+<text x="300.0" y="504" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" fill="#4a5e68" text-anchor="middle">220 Ω</text>
+<polyline points="360,520 430,520" fill="none" stroke="#1f4aa6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="430" y1="520" x2="470" y2="520" stroke="#1f4aa6" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="470,504 470,536 500,520" fill="#ff4a3d" stroke="#222222" stroke-width="2"/>
+<line x1="500" y1="504" x2="500" y2="536" stroke="#222222" stroke-width="3" stroke-linecap="round"/>
+<line x1="500" y1="520" x2="540" y2="520" stroke="#1f4aa6" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="484" y1="498" x2="494" y2="486" stroke="#222222" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="494" y1="498" x2="504" y2="486" stroke="#222222" stroke-width="1.6" stroke-linecap="round"/>
+<text x="485" y="480" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" fill="#4a5e68" text-anchor="middle">Red LED</text>
+<line x1="540" y1="520" x2="560" y2="520" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="560" y1="520" x2="560" y2="542" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="560" y1="542" x2="560" y2="552" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="546" y1="552" x2="574" y2="552" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="551" y1="557" x2="569" y2="557" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="556" y1="562" x2="564" y2="562" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="610" x2="254" y2="610" stroke="#1f4aa6" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="346" y1="610" x2="360" y2="610" stroke="#1f4aa6" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="254" y="601" width="92" height="18" fill="#fff" stroke="#1f4aa6" stroke-width="2.4"/>
+<text x="300.0" y="594" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" fill="#4a5e68" text-anchor="middle">220 Ω</text>
+<polyline points="360,610 430,610" fill="none" stroke="#1f4aa6" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round"/>
+<line x1="430" y1="610" x2="470" y2="610" stroke="#1f4aa6" stroke-width="2.4" stroke-linecap="round"/>
+<polygon points="470,594 470,626 500,610" fill="#2fd48b" stroke="#222222" stroke-width="2"/>
+<line x1="500" y1="594" x2="500" y2="626" stroke="#222222" stroke-width="3" stroke-linecap="round"/>
+<line x1="500" y1="610" x2="540" y2="610" stroke="#1f4aa6" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="484" y1="588" x2="494" y2="576" stroke="#222222" stroke-width="1.6" stroke-linecap="round"/>
+<line x1="494" y1="588" x2="504" y2="576" stroke="#222222" stroke-width="1.6" stroke-linecap="round"/>
+<text x="485" y="570" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" fill="#4a5e68" text-anchor="middle">Green LED</text>
+<line x1="540" y1="610" x2="560" y2="610" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="560" y1="610" x2="560" y2="632" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="560" y1="632" x2="560" y2="642" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="546" y1="642" x2="574" y2="642" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="551" y1="647" x2="569" y2="647" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="556" y1="652" x2="564" y2="652" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="745" x2="600" y2="745" stroke="#1f4aa6" stroke-width="2.4" stroke-linecap="round"/>
+<line x1="240" y1="775" x2="600" y2="775" stroke="#1f4aa6" stroke-width="2.4" stroke-linecap="round"/>
+<rect x="600" y="680" width="220" height="130" rx="6" fill="#fff" stroke="#13242d" stroke-width="2.4"/>
+<text x="710" y="672" font-family="'Segoe UI',Arial,sans-serif" font-size="15" font-weight="600" fill="#13242d" text-anchor="middle">16x2 LCD with I2C backpack (0x27)</text>
+<text x="612" y="705" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="13" font-weight="600" fill="#13242d" text-anchor="start">GND</text>
+<text x="612" y="727" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="13" font-weight="600" fill="#13242d" text-anchor="start">VCC</text>
+<text x="612" y="750" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="13" font-weight="600" fill="#13242d" text-anchor="start">SDA</text>
+<text x="612" y="780" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="13" font-weight="600" fill="#13242d" text-anchor="start">SCL</text>
+<line x1="600" y1="700" x2="560" y2="700" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<text x="552" y="705" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" fill="#13242d" text-anchor="end">GND</text>
+<line x1="600" y1="722" x2="560" y2="722" stroke="#c42b22" stroke-width="2.4" stroke-linecap="round"/>
+<text x="552" y="727" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" fill="#c42b22" text-anchor="end">5V</text>
+<text x="420" y="733" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="middle">SDA</text>
+<text x="420" y="763" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="middle">SCL</text>
+<rect x="640" y="470" width="200" height="150" rx="6" fill="#f6f8f9" stroke="#4a5e68" stroke-width="1.4"/>
+<text x="740" y="492" font-family="'Segoe UI',Arial,sans-serif" font-size="14" font-weight="600" fill="#13242d" text-anchor="middle">BC547 pinout</text>
+<text x="740" y="510" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#4a5e68" text-anchor="middle">flat side facing you, legs down</text>
+<path d="M700,560 A40,40 0 0 1 780,560 Z" fill="#dfe6ea" stroke="#13242d" stroke-width="2"/>
+<line x1="710" y1="560" x2="710" y2="590" stroke="#13242d" stroke-width="2.2" stroke-linecap="round"/>
+<text x="710" y="607" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="15" font-weight="600" fill="#13242d" text-anchor="middle">C</text>
+<text x="710" y="550" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#4a5e68" text-anchor="middle">1</text>
+<line x1="740" y1="560" x2="740" y2="590" stroke="#13242d" stroke-width="2.2" stroke-linecap="round"/>
+<text x="740" y="607" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="15" font-weight="600" fill="#13242d" text-anchor="middle">B</text>
+<text x="740" y="550" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#4a5e68" text-anchor="middle">2</text>
+<line x1="770" y1="560" x2="770" y2="590" stroke="#13242d" stroke-width="2.2" stroke-linecap="round"/>
+<text x="770" y="607" font-family="ui-monospace,Consolas,'Courier New',monospace" font-size="15" font-weight="600" fill="#13242d" text-anchor="middle">E</text>
+<text x="770" y="550" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#4a5e68" text-anchor="middle">3</text>
+<line x1="300" y1="837" x2="330" y2="837" stroke="#1f4aa6" stroke-width="2.4" stroke-linecap="round"/>
+<text x="338" y="842" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="start">signal</text>
+<line x1="410" y1="837" x2="440" y2="837" stroke="#c42b22" stroke-width="2.4" stroke-linecap="round"/>
+<text x="448" y="842" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="start">power</text>
+<line x1="520" y1="837" x2="550" y2="837" stroke="#222222" stroke-width="2.4" stroke-linecap="round"/>
+<text x="558" y="842" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="start">ground</text>
+<text x="40" y="868" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="start">All GND symbols connect to the same ESP32 GND pin. Resistor values (1 kΩ, 220 Ω) are typical; use the ones in your build.</text>
+</g>
+<rect x="14" y="360" width="124" height="150" rx="8" fill="#eef2f4" stroke="#13242d" stroke-width="2.4"/>
+<text x="76" y="388" font-family="'Segoe UI',Arial,sans-serif" font-size="17" font-weight="600" fill="#13242d" text-anchor="middle">Laptop</text>
+<text x="76" y="410" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="middle">Java app</text>
+<text x="76" y="428" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="middle">SerialReader</text>
+<text x="76" y="446" font-family="'Segoe UI',Arial,sans-serif" font-size="13" font-weight="400" fill="#4a5e68" text-anchor="middle">reads COM4</text>
+<text x="76" y="470" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#4a5e68" text-anchor="middle">driver_alerts.db</text>
+<text x="76" y="492" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#4a5e68" text-anchor="middle">DrowsinessDashboard</text>
+<line x1="138" y1="435" x2="190" y2="435" stroke="#222222" stroke-width="3.2" stroke-linecap="round"/>
+<text x="164" y="424" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="600" fill="#13242d" text-anchor="middle">USB</text>
+<text x="76" y="540" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#4a5e68" text-anchor="middle">USB cable: power and</text>
+<text x="76" y="556" font-family="'Segoe UI',Arial,sans-serif" font-size="12" font-weight="400" fill="#4a5e68" text-anchor="middle">serial data, 115200 baud</text>
+</svg>
